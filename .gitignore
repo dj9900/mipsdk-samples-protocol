@@ -363,3 +363,6 @@ FodyWeavers.xsd
 
 # WSL Zone.Identifier files
 **/*:Zone.Identifier
+
+# Python virtual environment
+backend/venv/
